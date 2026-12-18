@@ -1,113 +1,102 @@
-# 👋 Hi, I'm Varsha!
+# Hey there! 👋 I'm Varsha H S
 
-### 💻 Computer Engineering Student 
+### Computer Engineering Student | AI Enthusiast | Python Programmer
 
-I'm a Computer Engineering student interested in **software development,AI, and problem solving**.
+Welcome to my GitHub profile! 🚀
 
-* 💻 Building projects to strengthen my programming and development skills
-* 🤖 Interested in **AI data visualization**
-* 🎨 I also enjoy **UI/UX design**
-* 🎯 Currently working towards my **first software development internship**
+I'm a third-year Computer Engineering student passionate about exploring Artificial Intelligence, building innovative projects, and turning ideas into practical solutions.
 
----
-
-# 📚 Currently Learning
-
-* 🐍 Python
-* 🌐 Excel
-* 🔧 Git & GitHub
-* 🤖 Fundamentals of Data
+I enjoy learning new technologies, experimenting with AI-powered applications, and continuously improving my technical skills.
 
 ---
 
-# 💻 Tech Stack
+## 👩‍💻 About Me
 
-### 👩‍💻 Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### 🗄️ Database
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
-### 🛠️ Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge\&logo=pycharm\&logoColor=white)
-
-### 🎨 Design & Data
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge\&logo=canva\&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)
+- 🎓 Third-year Computer Engineering student.
+- 🐍 Interested in Python programming and problem-solving.
+- 🤖 Exploring Artificial Intelligence, Generative AI, Agentic AI, and RAG.
+- 💡 Passionate about building real-world technology solutions.
+- 🌱 Currently improving my programming, AI, and DSA skills.
+- 🏆 Runner-up at Think MIT – Care & Safety Domain.
 
 ---
 
-# 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
+**Programming Languages**
 
-### ✏️ AirSketch AI
+Python | Java | JavaScript
 
-A computer-vision based application that allows users to **draw using hand gestures**.
+**Web Technologies**
 
-**Focus:** Python • Computer Vision • MediaPipe • AI
+HTML | CSS
 
----
+**Database**
 
-### 📊 Employee Attrition Data Visualization
+SQL | SQLite
 
-An interactive data visualization project for exploring **employee attrition patterns and insights**.
+**Tools & Platforms**
 
-**Focus:** Python • Plotly • Data Visualization
+Git | GitHub | VS Code | PyCharm | Postman | Figma | Canva
 
----
+**Areas of Interest**
 
-### 🔍 CodeLens
-
-An automated code analysis and documentation system designed to help developers **detect errors, improve code and generate documentation**.
-
-**Focus:** Python • Flask • SQLite • HTML • CSS • JavaScript
+Artificial Intelligence | Generative AI | Agentic AI | RAG | Data Analytics
 
 ---
 
-# 🎯 My 2026 Goals
+## 🚀 Featured Projects
 
-* 🐍 Strengthen my Python skills
-* 🧠 Learn and practice Data Structures & Algorithms
-* 🚀 Build more real-world projects
-* 💻 Improve my GitHub profile
-* 🌐 Build a personal portfolio
-* 🤝 Contribute to open source
-* 💼 Get my first software development internship
+### 1. TrustCart – AI-Based Seller Authentication & Product Verification
+An AI-powered e-commerce verification system that uses document processing, OCR, and seller authentication to improve trust and transparency in online shopping.
 
----
+### 2. AirSketch AI
+An AI-powered virtual drawing application that uses hand gestures to enable users to draw in the air without physically touching a screen.
 
-# 🌐 Connect With Me
+### 3. MIT QuickFix
+A technology-driven solution developed in the Care & Safety domain, designed to address real-world problems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/varsha-h-s-b52baa343)
+🏆 **Achievement:** Runner-up at Think MIT.
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:varshavarsha9200@gmail.com)
+### 4. SmartCart AI
+An AI-powered shopping project developed using modern AI technologies and PayPal payment integration.
 
 ---
 
-# 📊 GitHub Stats
+## 📚 Currently Learning
 
-![](https://github-readme-stats.vercel.app/api?username=varshahikity\&theme=date_night\&hide_border=false\&include_all_commits=true\&count_private=false)
-
-![](https://nirzak-streak-stats.vercel.app/?user=varshahikity\&theme=date_night\&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=varshahikity\&theme=date_night\&hide_border=false\&include_all_commits=true\&count_private=false\&layout=compact)
+- Advanced Python Programming
+- Data Structures & Algorithms
+- Generative AI and Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Problem Solving and Logical Thinking
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+## 🏆 Achievements
+
+- 🥈 Runner-up – Think MIT, Care & Safety Domain.
+- 📜 Google Prompting Essentials Certification.
+- 📜 IBM Python for Data Science and AI Certification.
+- 📜 AI for Everyone – DeepLearning.AI.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=varshahikity&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varshahikity&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Let's Connect!
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/varshahikity)
+- 🐙 GitHub: [@varshahikity](https://github.com/varshahikity)
+
+---
+
+⭐ *"Learning, building, experimenting, and growing one project at a time."*
+
+Thanks for visiting my profile! 😊
